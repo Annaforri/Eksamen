@@ -1,0 +1,196 @@
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 0.5rem 2rem;
+  background-color: #000000;
+}
+header h3 {
+  font-size: clamp(1.3rem, 2.5vw, 1.6rem);
+  color: white;
+  letter-spacing: 0.1rem;
+}
+header nav ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1.5rem;
+}
+header nav ul li {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+header nav ul li a {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+  font-size: clamp(1.2rem, 2.5vw, 1.4rem);
+}
+header nav ul li a:hover {
+  color: #f5a890;
+  border: 1px solid #f5a890;
+}
+
+footer {
+  padding: 1rem 2rem;
+  background-color: #000000;
+  color: white;
+}
+footer form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  width: 80%;
+  margin: 0 auto;
+}
+footer form h3 {
+  font-size: clamp(1.3rem, 2.5vw, 1.6rem);
+  letter-spacing: 0.1rem;
+  text-align: center;
+}
+footer form label {
+  display: block;
+}
+footer form input {
+  background-color: #282828;
+  padding: 1rem;
+  border-radius: 5px;
+  border: 2px solid #656565;
+  color: white;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  margin-bottom: 1rem;
+}
+footer form textarea {
+  background-color: #282828;
+  padding: 1rem;
+  border-radius: 5px;
+  border: 2px solid #656565;
+  min-height: 100px;
+  resize: vertical;
+  color: white;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  margin-bottom: 1rem;
+}
+footer form button {
+  padding: 1rem 1.5rem;
+  border-radius: 5px;
+  border: none;
+  background-color: #f5a890;
+  color: #000000;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+footer form button:hover {
+  background-color: #ff784e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  line-height: 1.6;
+  margin: 0 auto;
+  padding: 0;
+  background-color: #f4f4f4;
+  font-size: 16px;
+  color: #000000;
+  width: 100% !important;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  height: clamp(300px, 50vh, 500px);
+}
+.hero picture, .hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.701);
+  z-index: 0;
+}
+
+.hero-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  padding: 0 1rem;
+  z-index: 2;
+}
+.hero-text h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+.hero-text p {
+  font-size: clamp(1rem, 3vw, 1.3rem);
+  color: #ffffff;
+}
+
+.kort {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid #000000;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+.kort:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  transform: translateY(-5px);
+}
+
+.grid-kort {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  width: 80%;
+  margin: 2rem auto;
+  grid-template-areas: "kort1" "kort2" "kort3" "kort4";
+}
+
+#om-webutvikling {
+  grid-area: kort1;
+}
+
+#om-oss {
+  grid-area: kort2;
+}
+
+#arbeidserfaring {
+  grid-area: kort3;
+}
+
+#kontakt {
+  grid-area: kort4;
+}
+
+@media (min-width: 768px) {
+  .grid-kort {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas: "kort1 kort2" "kort3 kort4";
+  }
+}

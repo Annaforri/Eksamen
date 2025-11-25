@@ -1,0 +1,47 @@
+@use 'design.scss';
+
+header{
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    padding: 0.5rem 2rem;
+    background-color:design.$svart;
+
+    h3{
+        font-size: clamp(1.3rem, 2.5vw, 1.6rem);
+        color:design.$hvit;
+        letter-spacing: 0.1rem;
+
+    }
+
+    nav{
+
+        
+        ul{
+            display:flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 1.5rem;
+                
+            li{
+                display: inline-block;
+                padding:5px 10px;
+                border-radius: 5px;
+
+                a{
+                    display: inline-block;
+                    padding:5px 10px;
+                    border-radius: 5px;
+                    text-decoration:none;
+                    color:design.$hvit;
+                    font-size: clamp(1.2rem, 2.5vw, 1.4rem);
+
+                    &:hover{
+                        color:design.$oransje;
+                        border: 1px solid design.$oransje;
+                    }
+                }
+            }
+        }
+    }
+}

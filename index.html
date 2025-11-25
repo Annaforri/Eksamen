@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="En enkel webside for webutvikling i 2025">
+    <title>Webutvikling 2025</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <h3>Labøvelser</h3>
+        <nav>
+            <ul>
+                <li><a href="#">Lab 1</a></li>
+                <li><a href="#om-oss">Lab 2</a></li>
+                <li><a href="#tjenester">Lab 3</a></li>
+                <li><a href="#kontakt">Lab 4</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+          <picture>
+    <!-- Desktop -->
+    <source 
+      media="(min-width: 1024px)" 
+      srcset="https://picsum.photos/id/1/1920/900"
+    />
+
+    <!-- Tablet -->
+    <source 
+      media="(min-width: 600px)" 
+      srcset="https://picsum.photos/id/1/1200/900"
+    />
+
+    <!-- Mobil (fallback) -->
+    <img 
+      src="https://picsum.photos/id/1/800/1200"
+      alt="Hero image"
+    />
+  </picture>
+  <div class="hero-text">
+    <h1>Webutvikling 2025</h1>
+    <p>Denne siden inneholder labøvelser for webutvikling.</p>
+  </div>
+</section>
+<main>
+    <div class="grid-kort">
+    <article id="om-webutvikling" class="kort">
+        <h2>Om Webutvikling 2025</h2>
+        <p>Dette kurset dekker moderne webutviklingsteknologier og praksiser for å bygge responsive og brukervennlige nettsider.</p>
+        <p>Vi vil utforske HTML, CSS,og andre verktøy som er essensielle for dagens webutviklere.Vi vil også se på beste praksis for koding og design, samt hvordan universell utforming og søkeoptimalisering henger sammen.</p>
+        <p>Eksamen vil holdes 29.November 2025, og være en flervalgseksamen</p>
+    </article>
+    <article id="om-oss" class="kort">
+        <h2>Om Oss</h2>
+        <p>Ny student i webutvikling ved Hiof, klar for å lære mer om moderne webteknologier. Kan ingenting om webutvikling fra før, men er ivrig etter å lære!</p>
+        <p>Har bakgrunn som fysioterapeut, og tar derfor et 360 graders karriere-skifte.</p>
+    </article>
+
+    <article id="arbeidserfaring" class="kort">
+        <h2>Arbeidserfaring</h2>
+        <ul>
+            <li>HTML5 Strukturering</li>
+            <li>CSS3 Styling</li>
+            <li>Universell utforming</li>
+            <li>Søkeoptimalisering</li>
+            <li>Sass</li>
+            <li>Server, databaser og skybaserte løsninger</li>
+            <li>GDPR og cookies</li>
+        </ul>
+    </article>
+
+
+    <aside class="kort">
+    <h4>HTML5 semantikk</h4>
+            <ul>
+              <li><a href="https://www.w3.org/TR/html52/semantics.html">HTML Semantics – W3C</a></li>
+              <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element">HTML-elementer – MDN</a></li>
+              <li><a href="https://www.freecodecamp.org/news/html5-semantic-elements/">Semantic elements – freeCodeCamp</a></li>
+              <li><a href="https://www.geeksforgeeks.org/semantic-html5-elements/">Semantic elements – GeeksforGeeks</a></li>
+              <li><a href="https://www.smashingmagazine.com/2018/05/semantic-html5-elements/">Smashing Magazine</a></li>
+            </ul>
+    </aside>
+    </div>
+</main>
+
+    <footer>
+        <form>
+            <h3 id="kontakt">Kontakt Oss</h3>
+            <label for="navn">Ditt navn:</label>
+            <input type="text" id="navn" name="navn" required>
+
+            <label for="epost">E-post:</label>
+            <input type="email" id="epost" name="epost" required>
+
+            <label for="melding">Melding:</label>
+            <textarea id="melding" name="melding" required></textarea>
+
+            <button type="submit">Send kontaktskjema</button>
+        </form>
+    </footer>
+</body>
+</html>
